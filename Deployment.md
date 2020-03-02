@@ -31,6 +31,18 @@
 
 ### 배포 과정
 
+#### 빌드 실행
+
+```bash
+npm run build
+```
+
+#### 빌드용 git에 push
+
+```bash
+npm run publish [serverName]
+```
+
 #### Remote 서버에 디렉토리 생성
 
 첫 배포시 서버에 파일을 생성하기 위해 아래의 명령을 실행해야 합니다.
@@ -41,10 +53,6 @@
 npm run remote [serverName] -- setup
 npm run remote [serverName] -- setup --force
 ```
-
-#### 빌드 실행
-
-#### 빌드용 git에 push
 
 #### Remote 서버에 배포
 
