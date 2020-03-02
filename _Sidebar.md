@@ -1,3 +1,2 @@
-[Home](./)
-
-[Home](./home)
+- [Home](./)
+- [Home](./home)
