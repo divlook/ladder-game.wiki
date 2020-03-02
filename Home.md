@@ -3,13 +3,25 @@
 
 ## Link
 
-- [Github][github]
-- [Demo][demo]
+[Github][github]
 
-## Guide
+[Demo][demo]
 
-- [프로젝트 구조 (Project Structure)](./structure)
-- 설치 (Installation)
-- 설정 (Settings)
-- 명령어들 (Commands)
-- 배포 (Deployment)
+## Wiki
+
+[Home](./)
+
+[Project Structure](./structure)<br>
+프로젝트 구조
+
+Installation<br>
+설치
+
+Settings<br>
+설정
+
+Commands<br>
+명령어들
+
+Deployment<br>
+배포
