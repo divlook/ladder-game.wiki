@@ -17,11 +17,11 @@
 [Installation](./installation)<br>
 설치
 
-[Settings](./Settings)<br>
+[Settings](./settings)<br>
 설정
 
-Commands<br>
+[Commands](./commands)<br>
 명령어들
 
-Deployment<br>
+[Deployment](./deployment)<br>
 배포
