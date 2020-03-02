@@ -6,10 +6,26 @@
 - [Github][github]
 - [Demo][demo]
 
-## Guide
+## Wiki
 
-- [프로젝트 구조 (Project Structure)](./structure)
-- 설치 (Installation)
-- 설정 (Settings)
-- 명령어들 (Commands)
-- 배포 (Deployment)
+- [Home](./)
+
+- [Project Structure](./structure)
+
+  프로젝트 구조
+
+- Installation
+
+    설치
+
+- Settings
+
+    설정
+
+- Commands
+
+    명령어들
+
+- Deployment
+
+    배포
