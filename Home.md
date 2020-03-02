@@ -14,7 +14,7 @@
 [Project Structure](./structure)<br>
 프로젝트 구조
 
-Installation<br>
+[Installation](./installation)<br>
 설치
 
 Settings<br>
