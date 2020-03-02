@@ -17,7 +17,7 @@
 [Installation](./installation)<br>
 설치
 
-Settings<br>
+[Settings](./Settings)<br>
 설정
 
 Commands<br>
