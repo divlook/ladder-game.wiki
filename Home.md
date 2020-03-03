@@ -1,15 +1,12 @@
-[demo]: https://ladder.divlook.dev/
-[github]: https://github.com/divlook/ladder-game/
-
 ## Link
 
-[Github][github]
+[Wiki](https://github.com/divlook/ladder-game/wiki/)
 
-[Demo][demo]
+[미리보기](https://ladder.divlook.dev/)
+
+[소개 및 기술 스택](https://github.com/divlook/ladder-game/blob/master/README.md)
 
 ## Guides
-
-[Home](https://github.com/divlook/ladder-game/wiki/)
 
 [Project Structure](https://github.com/divlook/ladder-game/wiki/structure/)<br>
 프로젝트 구조
