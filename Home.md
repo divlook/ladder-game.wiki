@@ -7,7 +7,7 @@
 
 [Demo][demo]
 
-## Wiki
+## Guides
 
 [Home](https://github.com/divlook/ladder-game/wiki/)
 
