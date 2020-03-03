@@ -22,3 +22,6 @@
 
 [Deployment](https://github.com/divlook/ladder-game/wiki/deployment/)<br>
 배포
+
+[Page rules](https://github.com/divlook/ladder-game/wiki/page-rules/)<br>
+페이지 규칙

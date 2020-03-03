@@ -1,4 +1,4 @@
-## 페이지 규칙 (Page Rules)
+## 페이지 규칙 (Page rules)
 
 NextJs에서 페이지를 만들기 위해서는 `{workspace}/pages` 폴더에 [React Component](https://reactjs.org/docs/components-and-props.html)를 export 하는 `.js`, `.ts`, `.jsx`, `.tsx` 파일을 추가해야됩니다.
 
