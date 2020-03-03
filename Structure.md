@@ -63,7 +63,16 @@ ladder-game/
 ┃ ┃
 ┃ ┗ 외부 라이브러리 사용시 여기에 추가해서 사용
 ┃
-┗ scripts/
+┣ scripts/
+┃ ┃
+┃ ┗ Node 또는 Shell scripts
+┃
+┣ .storybook/
+┃ ┃
+┃ ┗ Storybook 관련 설정 폴더
+┃
+┗ stories/
   ┃
-  ┗ Node 또는 Shell scripts
+  ┗ Storybook 문서 폴더
+
 ```
