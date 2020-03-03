@@ -9,19 +9,19 @@
 
 ## Wiki
 
-[Home](./)
+[Home](https://github.com/divlook/ladder-game/wiki/)
 
-[Project Structure](./structure)<br>
+[Project Structure](https://github.com/divlook/ladder-game/wiki/structure/)<br>
 프로젝트 구조
 
-[Installation](./installation)<br>
+[Installation](https://github.com/divlook/ladder-game/wiki/installation/)<br>
 설치
 
-[Settings](./settings)<br>
+[Settings](https://github.com/divlook/ladder-game/wiki/settings/)<br>
 설정
 
-[Commands](./commands)<br>
+[Commands](https://github.com/divlook/ladder-game/wiki/commands/)<br>
 명령어들
 
-[Deployment](./deployment)<br>
+[Deployment](https://github.com/divlook/ladder-game/wiki/deployment/)<br>
 배포

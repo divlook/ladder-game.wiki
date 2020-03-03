@@ -1,6 +1,6 @@
 ## 배포 (Deployment)
 
-배포를 위한 설정파일은 `{workspace}/configs/deploy` 폴더에 있습니다. 설정파일 만드는 방법은 [Settings](./settings) 내용을 참고해주세요.
+배포를 위한 설정파일은 `{workspace}/configs/deploy` 폴더에 있습니다. 설정파일 만드는 방법은 [Settings](https://github.com/divlook/ladder-game/wiki/settings) 내용을 참고해주세요.
 
 기본적으로 `main.env.example`, `sub.env.example` 2개의 예제 파일이 있는데, 사용할 서버의 개수에 따라 자유롭게 추가하거나 삭제할 수 있습니다.
 

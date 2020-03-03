@@ -46,7 +46,7 @@ npm run lint
 npm run publish [serverName]
 ```
 
-상용 서비스에만 필요한 파일들(build된 소스 포함)을 배포용 git에 push합니다. 배포관련 설정은 [Deployment](./deployment)를 확인해주세요.
+상용 서비스에만 필요한 파일들(build된 소스 포함)을 배포용 git에 push합니다. 배포관련 설정은 [Deployment](https://github.com/divlook/ladder-game/wiki/deployment)를 확인해주세요.
 
 ### npm run remote
 
@@ -54,7 +54,7 @@ npm run publish [serverName]
 npm run remote [serverName] [-- [setup] [--force]]
 ```
 
-pm2를 사용하여 서버에 원격으로 연결합니다. 배포관련 설정은 [Deployment](./deployment)를 확인해주세요.
+pm2를 사용하여 서버에 원격으로 연결합니다. 배포관련 설정은 [Deployment](https://github.com/divlook/ladder-game/wiki/deployment)를 확인해주세요.
 
 pm2 deploy는 기본적으로 로컬과 remote의 git 상태가 같지 않으면 실행되지 않습니다. 만약 강제로 하고 싶다면 `force` 옵션을 사용하세요. (`npm run remote [serverName] -- --force`)
 
@@ -64,7 +64,7 @@ pm2 deploy는 기본적으로 로컬과 remote의 git 상태가 같지 않으면
 npm run deploy
 ```
 
-현재 작업 내용을 서버에 배포합니다. 배포관련 설정은 [Deployment](./deployment)를 확인해주세요.
+현재 작업 내용을 서버에 배포합니다. 배포관련 설정은 [Deployment](https://github.com/divlook/ladder-game/wiki/deployment)를 확인해주세요.
 
 `npm run build`, `npm run publish`, `npm run remote`를 순서대로 실행합니다.
 
