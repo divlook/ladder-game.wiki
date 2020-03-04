@@ -27,3 +27,7 @@
 페이지 규칙
 
 [React Hooks API](https://github.com/divlook/ladder-game/wiki/react-hooks-api/)<br>
+
+## Review
+
+[Beta (v0.1.3)](https://github.com/divlook/ladder-game/wiki/v0.1.3)
