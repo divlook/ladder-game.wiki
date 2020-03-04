@@ -173,3 +173,20 @@ const ExamplePage: NextPage = () => {
 > https://github.com/divlook/ladder-game/blob/v0.1.1/pages/index.tsx
 
 ### useCallback
+
+```ts
+useCallback(callback: T, deps: React.DependencyList): T
+```
+
+```js
+const memoizedCallback = useCallback(
+  () => {
+    doSomething(a, b);
+  },
+  [a, b],
+)
+```
+
+> 예제 출처 : https://ko.reactjs.org/docs/hooks-reference.html#usecallback
+
+`useCallback`은 [메모이제이션](https://ko.wikipedia.org/wiki/%EB%A9%94%EB%AA%A8%EC%9D%B4%EC%A0%9C%EC%9D%B4%EC%85%98)된 콜백을 반환합니다. Function Component 내에서 선언된 콜백 함수를 자식 컴포넌트에게 전달할 때 `useCallback`을 사용하지 않으면 부모 컴포넌트의 재렌더링 여부와 상관없이 자식 컴포넌트는 `Props` 변경되어 계속해서 재렌더링 될 것입니다. `useCallback`은 의존성(`deps`) 값이 변경되지 않으면 동일한 값을 참조하여 자식 컴포넌트의 불필요한 재렌더링을 방지할 수 있습니다.
