@@ -1,5 +1,3 @@
-## React Hooks API
-
 이 프로젝트는 React Hook을 학습하기 위해 의도적으로 React Function Component만 사용하였습니다. Hook API는 React 16.8부터 사용할 수 있습니다.
 
 Hook API에 대한 자세한 설명은 [React Hook 가이드](https://ko.reactjs.org/docs/hooks-intro.html)를 참고해주세요.
@@ -8,7 +6,13 @@ React Component에서 `State`와 `Lifecycle`을 사용하려면 Class Component�
 
 `Lifecycle`은 전부 사용할 수는 없고 `componentDidMount`, `componentWillUnmount`를 유사하게 구현할 수 있습니다.
 
-### useRef
+- [useRef](#useref)
+- [useState](#usestate)
+- [useEffect](#useeffect)
+- [useReducer](#usereducer)
+- [useCallback](#usecallback)
+
+## useRef
 
 ```js
 const refContainer = useRef(initialValue)
@@ -34,7 +38,7 @@ function TextInputWithFocusButton() {
 
 > 위 예제 출처 : https://ko.reactjs.org/docs/hooks-reference.html#useref
 
-### useState
+## useState
 
 ```js
 const [state, setState] = useState(initialState)
@@ -72,7 +76,7 @@ setState(prevState => {
 
 > 위 예제 출처 : https://ko.reactjs.org/docs/hooks-reference.html#usestate
 
-### useEffect
+## useEffect
 
 ```ts
 useEffect(effect: React.EffectCallback, deps?: React.DependencyList | undefined): void
@@ -109,7 +113,7 @@ useEffect(() => {
 
 `useEffect`는 `effect` 함수 내에서 함수를 `return`하여 `clean-up` 함수를 만들 수 있습니다. `clean-up` 함수는 컴포넌트가 제거되거나 재렌더링으로 인해 `effect` 함수가 다시 실행될 때 실행됩니다.
 
-### useReducer
+## useReducer
 
 ```js
 const [state, dispatch] = useReducer(reducer, initialState)
@@ -172,7 +176,7 @@ const ExamplePage: NextPage = () => {
 > https://github.com/divlook/ladder-game/blob/v0.1.1/reducers/index.reducer.ts<br>
 > https://github.com/divlook/ladder-game/blob/v0.1.1/pages/index.tsx
 
-### useCallback
+## useCallback
 
 ```ts
 useCallback(callback: T, deps: React.DependencyList): T
