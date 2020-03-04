@@ -171,10 +171,10 @@ const ExamplePage: NextPage = () => {
 }
 ```
 
-> https://github.com/divlook/ladder-game/blob/v0.1.1/reducers/index.type.ts<br>
-> https://github.com/divlook/ladder-game/blob/v0.1.1/reducers/index.action.ts<br>
-> https://github.com/divlook/ladder-game/blob/v0.1.1/reducers/index.reducer.ts<br>
-> https://github.com/divlook/ladder-game/blob/v0.1.1/pages/index.tsx
+> https://github.com/divlook/ladder-game/blob/v0.1.3/reducers/index.type.ts<br>
+> https://github.com/divlook/ladder-game/blob/v0.1.3/reducers/index.action.ts<br>
+> https://github.com/divlook/ladder-game/blob/v0.1.3/reducers/index.reducer.ts<br>
+> https://github.com/divlook/ladder-game/blob/v0.1.3/pages/index.tsx
 
 ## useCallback
 
