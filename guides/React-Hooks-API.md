@@ -19,7 +19,7 @@ const refContainer = useRef(initialValue)
 // refContainer.current === initialValue
 ```
 
-`useRef`는 `initialValue`로 전달된 값을 `current`라는 프로퍼티에 저장하고 변경가능한 순수 자바스크립트 객체를 반환합니다. Function Component 안에서 작성한 변수는 렌더링 될 때마다 초기화되는데, `useRef`는 객체를 유지시키는 유일한 방법입니다. `useRef`로 생성된 객체는 값을 변경해도 리렌더링되지 않습니다.
+`useRef`는 `initialValue`로 전달된 값을 `current`라는 프로퍼티에 저장하고 변경가능한 순수 자바스크립트 객체를 반환합니다. Function Component 안에서 작성한 변수는 렌더링 될 때마다 초기화되는데, `useRef`를 사용하면 동일한 객체가 유지됩니다. `useRef`로 생성된 객체는 값을 변경해도 리렌더링되지 않습니다.
 
 ```jsx
 function TextInputWithFocusButton() {
