@@ -30,4 +30,4 @@
 
 ## Review
 
-[Beta (v0.1.3)](https://github.com/divlook/ladder-game/wiki/v0.1.3)
+[개발 후기 (v0.1.3)](https://github.com/divlook/ladder-game/wiki/v0.1.3)
